@@ -316,14 +316,6 @@
             E-mail
             <input name="email" type="email" autocomplete="email" required>
           </label>
-          <label>
-            Empresa
-            <input name="empresa" type="text" autocomplete="organization">
-          </label>
-          <label>
-            Cargo ou área
-            <input name="cargo_ou_area" type="text">
-          </label>
           <label class="full">
             Interesse principal
             <select name="interesse">
@@ -386,8 +378,6 @@
           const body = [
             `Nome: ${data.get('nome') || ''}`,
             `E-mail: ${data.get('email') || ''}`,
-            `Empresa: ${data.get('empresa') || ''}`,
-            `Cargo ou área: ${data.get('cargo_ou_area') || ''}`,
             `Interesse principal: ${data.get('interesse') || ''}`,
             '',
             'Mensagem:',
