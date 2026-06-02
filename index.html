@@ -306,7 +306,7 @@
           </p>
         </div>
 
-        <form class="contact-card contact-form" action="mailto:dacomercial89@gmail.com" method="post" enctype="text/plain" aria-label="Formulário de contato comercial">
+        <form id="contact-form" class="contact-card contact-form" aria-label="Formulário de contato comercial">
           <span class="contact-label">Contato comercial</span>
           <label>
             Nome
@@ -374,5 +374,32 @@
       <span>© 2026 Direção Autêntica. Todos os direitos reservados.</span>
       <a href="https://direcaoautentica.com.br/">direcaoautentica.com.br</a>
     </footer>
+    <script>
+      const contactForm = document.querySelector('#contact-form');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+
+          const data = new FormData(contactForm);
+          const subject = 'Contato comercial - Direção Autêntica';
+          const body = [
+            `Nome: ${data.get('nome') || ''}`,
+            `E-mail: ${data.get('email') || ''}`,
+            `Empresa: ${data.get('empresa') || ''}`,
+            `Cargo ou área: ${data.get('cargo_ou_area') || ''}`,
+            `Interesse principal: ${data.get('interesse') || ''}`,
+            '',
+            'Mensagem:',
+            data.get('mensagem') || ''
+          ].join('\n');
+
+          const mailto = new URL('mailto:dacomercial89@gmail.com');
+          mailto.searchParams.set('subject', subject);
+          mailto.searchParams.set('body', body);
+          window.location.href = mailto.toString();
+        });
+      }
+    </script>
   </body>
 </html>
