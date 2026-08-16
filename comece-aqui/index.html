@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa de Capacidade | Direção Autêntica</title>
+  <meta name="description" content="Uma primeira leitura pelo RODA para tornar sua fila visível, comparar impactos e escolher um próximo movimento possível.">
+  <meta name="theme-color" content="#f4eddf">
+  <link rel="canonical" href="https://direcaoautentica.com.br/comece-aqui/">
+  <link rel="icon" href="../assets/bussola-3d.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-v2.css?v=14">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#mapa">Pular para o mapa</a>
+  <header class="topbar">
+    <a class="brand" href="../" aria-label="Voltar para Direção Autêntica"><img src="../assets/bussola-3d.png" alt="" aria-hidden="true"><span>Direção <em>autêntica</em></span></a>
+    <a class="back-link" href="../">Voltar para a página principal</a>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Uma primeira leitura pelo RODA</p>
+        <h1 id="hero-title">Mapa de Capacidade</h1>
+        <p class="hero-lead">Quando tudo fica junto na cabeça, assuntos diferentes podem parecer igualmente urgentes. Este quadro ajuda você a enxergar a fila antes de escolher.</p>
+        <p class="capacity-definition"><strong>Capacidade, aqui, não é habilidade.</strong> É o espaço real que você tem disponível para lidar com o que está em cena hoje.</p>
+        <p class="hero-note">Ao final, você terá uma fila visível, uma comparação de impacto e um tema escolhido para colocar em movimento.</p>
+        <a class="button" href="#mapa">Montar minha fila de hoje</a>
+      </div>
+      <div class="map-preview" role="img" aria-label="Prévia visual das quatro etapas do Mapa de Capacidade: Registra, Organiza, Decide e Age">
+        <span>Seu quadro de hoje</span>
+        <ol aria-hidden="true"><li><b>R</b>O que está na fila?</li><li><b>O</b>Quanto cada tema interfere?</li><li><b>D</b>Onde vale focar primeiro?</li><li><b>A</b>O que pode entrar em movimento?</li></ol>
+      </div>
+    </section>
+
+    <section id="mapa" class="worksheet-section">
+      <form class="shell worksheet" data-capacity-form novalidate>
+        <div class="worksheet-intro">
+          <div><p class="eyebrow">Seu mapa</p><h2>Primeiro, torne a fila visível.</h2></div>
+          <div class="privacy-note"><strong>Cerca de 7 minutos · sem cadastro</strong><span>Nada é enviado ou armazenado. As respostas existem apenas nesta tela e desaparecem ao atualizar ou fechar a página.</span></div>
+        </div>
+
+        <aside class="experience-note" aria-label="Orientação para esta leitura">
+          <strong>Você não precisa mapear tudo.</strong>
+          <span>Traga de um a cinco temas que estejam disputando espaço agora. Este exercício não interpreta o sistema por você; ele ajuda a criar contraste para uma primeira escolha.</span>
+        </aside>
+
+        <nav class="step-progress" aria-label="Etapas do ciclo RODA" data-step-progress>
+          <button type="button" data-go-step="0" aria-current="step"><span>R</span><b>Registra</b><small>1 de 4</small></button>
+          <button type="button" data-go-step="1" disabled><span>O</span><b>Organiza</b><small>2 de 4</small></button>
+          <button type="button" data-go-step="2" disabled><span>D</span><b>Decide</b><small>3 de 4</small></button>
+          <button type="button" data-go-step="3" disabled><span>A</span><b>Age</b><small>4 de 4</small></button>
+        </nav>
+
+        <fieldset class="step-card is-active" data-step-panel="0" tabindex="-1">
+          <legend><span>R</span><b>Registra</b><small>O que está disputando espaço hoje?</small></legend>
+          <div class="step-copy"><h3>Tire os assuntos da cabeça e coloque um em cada cartão.</h3><p>Não explique demais nem tente organizar ainda. Uma frase curta já é suficiente para cada tema.</p></div>
+          <div class="backlog-builder" data-backlog-builder aria-live="polite"></div>
+          <button class="add-card-button" type="button" data-add-backlog>+ Adicionar outro tema</button>
+          <p class="inline-feedback" data-feedback="0" role="alert" hidden></p>
+          <div class="step-navigation step-navigation-end"><button class="button" type="button" data-next-step>Ver minha fila</button></div>
+        </fieldset>
+
+        <fieldset class="step-card" data-step-panel="1" tabindex="-1">
+          <legend><span>O</span><b>Organiza</b><small>Quanto cada tema interfere?</small></legend>
+          <div class="step-copy"><h3>Sua fila ficou assim. Agora, crie contraste entre os temas.</h3><p>Para cada cartão, indique quanto esse assunto interfere na sua satisfação hoje. O número não decide por você; ele apenas ajuda a enxergar diferenças.</p></div>
+          <section class="carry-forward" aria-labelledby="impact-preview-title">
+            <header><div><span>Seu quadro até aqui</span><h3 id="impact-preview-title">A fila que você registrou</h3></div><small>1 quase não interfere · 5 pesa em várias áreas</small></header>
+            <div class="impact-list" data-impact-list></div>
+          </section>
+          <p class="inline-feedback" data-feedback="1" role="alert" hidden></p>
+          <div class="step-navigation"><button class="button button-secondary" type="button" data-previous-step>Voltar</button><button class="button" type="button" data-next-step>Comparar impactos</button></div>
+        </fieldset>
+
+        <fieldset class="step-card" data-step-panel="2" tabindex="-1">
+          <legend><span>D</span><b>Decide</b><small>Onde vale focar primeiro?</small></legend>
+          <div class="step-copy"><h3>O quadro mostra contraste. A escolha continua sendo sua.</h3><p>Os cartões aparecem do maior para o menor impacto informado. Impacto alto não significa resposta simples — use a visualização para escolher o tema que pede foco neste ciclo.</p></div>
+          <section class="carry-forward" aria-labelledby="focus-preview-title">
+            <header><div><span>Seu quadro até aqui</span><h3 id="focus-preview-title">Escolha um cartão para o foco</h3></div><small>Os outros continuarão visíveis, fora deste ciclo.</small></header>
+            <div class="focus-board" data-focus-board role="radiogroup" aria-label="Temas da fila organizados por impacto"></div>
+          </section>
+          <label class="focus-reason" for="focus-reason"><b>O que faz esse tema merecer foco agora?</b><span>Não procure a justificativa perfeita. Registre o que ficou mais evidente quando você olhou o quadro.</span><textarea id="focus-reason" name="focus_reason" rows="4" placeholder="Ex.: ele está interferindo nas outras decisões e continua voltando mesmo quando tento deixá-lo para depois..."></textarea></label>
+          <p class="inline-feedback" data-feedback="2" role="alert" hidden></p>
+          <div class="step-navigation"><button class="button button-secondary" type="button" data-previous-step>Voltar</button><button class="button" type="button" data-next-step>Levar este foco adiante</button></div>
+        </fieldset>
+
+        <fieldset class="step-card step-action" data-step-panel="3" tabindex="-1">
+          <legend><span>A</span><b>Age</b><small>O que pode entrar em movimento?</small></legend>
+          <section class="action-context" aria-labelledby="action-context-title">
+            <span>Você trouxe até aqui</span>
+            <h3 id="action-context-title" data-action-focus>Nenhum foco escolhido.</h3>
+            <div><b data-action-impact>Impacto não informado</b><p data-action-reason>Sem observação adicional.</p></div>
+          </section>
+          <label for="proximo-passo">Qual é o menor movimento possível diante deste tema?</label>
+          <p class="field-help">Pode ser agir, conversar, investigar, pedir apoio, preservar energia, estabelecer um limite ou buscar um profissional. A proposta não é resolver o tema inteiro, mas reconhecer o que pode começar.</p>
+          <textarea id="proximo-passo" name="proximo_passo" rows="5" placeholder="Ex.: separar fatos e receios; pedir uma informação; marcar um atendimento; preparar uma conversa..."></textarea>
+          <aside class="scope-note"><strong>Se algo ultrapassar o que você consegue organizar com segurança, o mapa pode parar aqui.</strong><span>O próximo movimento também pode ser buscar o apoio adequado.</span></aside>
+          <p class="inline-feedback" data-feedback="3" role="alert" hidden></p>
+          <div class="step-navigation"><button class="button button-secondary" type="button" data-previous-step>Voltar</button><button class="button" type="button" data-finish-map>Ver meu mapa de hoje</button></div>
+        </fieldset>
+
+        <section class="map-result" data-map-result hidden aria-labelledby="result-title" aria-live="polite">
+          <div class="print-watermark" aria-hidden="true"><img src="../assets/bussola-3d.png" alt=""><span>Direção <em>autêntica</em></span></div>
+          <header class="result-header"><p class="eyebrow">Resultado de um ciclo do RODA</p><h2 id="result-title">Seu mapa de hoje</h2><p>O quadro não escolheu por você. Ele tornou a fila e a diferença entre os temas mais visíveis para apoiar a sua escolha.</p></header>
+          <div class="result-board">
+            <article><span>Em cena</span><h3>Sua fila visível</h3><div class="result-backlog" data-result-backlog></div></article>
+            <article class="result-focus"><span>Foco deste ciclo</span><h3 data-result="focus">Não escolhido neste ciclo.</h3><b class="result-impact" data-result="impact">Impacto não informado</b><p data-result="reason">Nenhuma observação foi registrada neste ciclo.</p><div class="out-of-queue"><b>Fora deste ciclo</b><p data-result="outside">Nenhum outro tema foi registrado.</p></div></article>
+            <article class="result-action"><span>Próximo movimento</span><h3>O que pode começar</h3><p data-result="proximo_passo">Não registrado neste ciclo.</p></article>
+          </div>
+          <div class="result-close"><div><p class="eyebrow">A leitura não termina aqui</p><h3>A realidade muda. A fila também pode mudar.</h3><p>Você pode voltar, rever os impactos e escolher de novo. Esta experiência mostra um ponto de partida; não substitui uma leitura acompanhada das relações entre os temas.</p></div><div class="map-actions"><button class="button" type="button" data-save-image>Salvar meu mapa como imagem</button><button class="button button-secondary" type="button" data-print-map>Imprimir ou salvar em PDF</button><p class="save-feedback" data-save-feedback role="status" aria-live="polite">No celular, a imagem é a opção mais simples. A impressão em PDF depende do navegador.</p><button class="text-button" type="button" data-review-map>Rever minha leitura</button></div></div>
+        </section>
+        <noscript><p class="noscript-note">Este exercício interativo precisa que o JavaScript esteja ativado no navegador.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>Este material é uma ferramenta de reflexão e organização. Não substitui avaliação, diagnóstico ou acompanhamento profissional.</p><span>© <span data-year></span> Direção Autêntica</span></footer>
+  <script src="script.js?v=8"></script>
+</body>
+</html>
