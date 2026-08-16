@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles-v2.css?v=14">
+  <link rel="stylesheet" href="styles-v2.css?v=15">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -57,7 +57,8 @@
         </nav>
 
         <fieldset class="step-card is-active" data-step-panel="0" tabindex="-1">
-          <legend><span>R</span><b>Registra</b><small>O que está disputando espaço hoje?</small></legend>
+          <legend class="visually-hidden">Registra — O que está disputando espaço hoje?</legend>
+          <div class="step-heading"><span>R</span><b>Registra</b><small>O que está disputando espaço hoje?</small></div>
           <div class="step-copy"><h3>Tire os assuntos da cabeça e coloque um em cada cartão.</h3><p>Não explique demais nem tente organizar ainda. Uma frase curta já é suficiente para cada tema.</p></div>
           <div class="backlog-builder" data-backlog-builder aria-live="polite"></div>
           <button class="add-card-button" type="button" data-add-backlog>+ Adicionar outro tema</button>
@@ -66,7 +67,8 @@
         </fieldset>
 
         <fieldset class="step-card" data-step-panel="1" tabindex="-1">
-          <legend><span>O</span><b>Organiza</b><small>Quanto cada tema interfere?</small></legend>
+          <legend class="visually-hidden">Organiza — Quanto cada tema interfere?</legend>
+          <div class="step-heading"><span>O</span><b>Organiza</b><small>Quanto cada tema interfere?</small></div>
           <div class="step-copy"><h3>Sua fila ficou assim. Agora, crie contraste entre os temas.</h3><p>Para cada cartão, indique quanto esse assunto interfere na sua satisfação hoje. O número não decide por você; ele apenas ajuda a enxergar diferenças.</p></div>
           <section class="carry-forward" aria-labelledby="impact-preview-title">
             <header><div><span>Seu quadro até aqui</span><h3 id="impact-preview-title">A fila que você registrou</h3></div><small>1 quase não interfere · 5 pesa em várias áreas</small></header>
@@ -77,7 +79,8 @@
         </fieldset>
 
         <fieldset class="step-card" data-step-panel="2" tabindex="-1">
-          <legend><span>D</span><b>Decide</b><small>Onde vale focar primeiro?</small></legend>
+          <legend class="visually-hidden">Decide — Onde vale focar primeiro?</legend>
+          <div class="step-heading"><span>D</span><b>Decide</b><small>Onde vale focar primeiro?</small></div>
           <div class="step-copy"><h3>O quadro mostra contraste. A escolha continua sendo sua.</h3><p>Os cartões aparecem do maior para o menor impacto informado. Impacto alto não significa resposta simples — use a visualização para escolher o tema que pede foco neste ciclo.</p></div>
           <section class="carry-forward" aria-labelledby="focus-preview-title">
             <header><div><span>Seu quadro até aqui</span><h3 id="focus-preview-title">Escolha um cartão para o foco</h3></div><small>Os outros continuarão visíveis, fora deste ciclo.</small></header>
@@ -89,7 +92,8 @@
         </fieldset>
 
         <fieldset class="step-card step-action" data-step-panel="3" tabindex="-1">
-          <legend><span>A</span><b>Age</b><small>O que pode entrar em movimento?</small></legend>
+          <legend class="visually-hidden">Age — O que pode entrar em movimento?</legend>
+          <div class="step-heading"><span>A</span><b>Age</b><small>O que pode entrar em movimento?</small></div>
           <section class="action-context" aria-labelledby="action-context-title">
             <span>Você trouxe até aqui</span>
             <h3 id="action-context-title" data-action-focus>Nenhum foco escolhido.</h3>
@@ -111,7 +115,7 @@
             <article class="result-focus"><span>Foco deste ciclo</span><h3 data-result="focus">Não escolhido neste ciclo.</h3><b class="result-impact" data-result="impact">Impacto não informado</b><p data-result="reason">Nenhuma observação foi registrada neste ciclo.</p><div class="out-of-queue"><b>Fora deste ciclo</b><p data-result="outside">Nenhum outro tema foi registrado.</p></div></article>
             <article class="result-action"><span>Próximo movimento</span><h3>O que pode começar</h3><p data-result="proximo_passo">Não registrado neste ciclo.</p></article>
           </div>
-          <div class="result-close"><div><p class="eyebrow">A leitura não termina aqui</p><h3>A realidade muda. A fila também pode mudar.</h3><p>Você pode voltar, rever os impactos e escolher de novo. Esta experiência mostra um ponto de partida; não substitui uma leitura acompanhada das relações entre os temas.</p></div><div class="map-actions"><button class="button" type="button" data-save-image>Salvar meu mapa como imagem</button><button class="button button-secondary" type="button" data-print-map>Imprimir ou salvar em PDF</button><p class="save-feedback" data-save-feedback role="status" aria-live="polite">No celular, a imagem é a opção mais simples. A impressão em PDF depende do navegador.</p><button class="text-button" type="button" data-review-map>Rever minha leitura</button></div></div>
+          <div class="result-close"><div><p class="eyebrow">A leitura não termina aqui</p><h3>A realidade muda. A fila também pode mudar.</h3><p>Você pode voltar, rever os impactos e escolher de novo. Esta experiência mostra um ponto de partida; não substitui uma leitura acompanhada das relações entre os temas.</p></div><div class="map-actions"><button class="button" type="button" data-save-image>Salvar meu mapa como imagem</button><button class="button button-secondary" type="button" data-print-map>Imprimir ou salvar em PDF</button><p class="save-feedback" data-save-feedback role="status" aria-live="polite"><span class="save-feedback-mobile">No celular, salve o mapa como imagem para guardar esta leitura.</span><span class="save-feedback-desktop">Você também pode imprimir ou salvar esta leitura em PDF.</span></p><button class="text-button" type="button" data-review-map>Rever minha leitura</button></div></div>
         </section>
         <noscript><p class="noscript-note">Este exercício interativo precisa que o JavaScript esteja ativado no navegador.</p></noscript>
       </form>
