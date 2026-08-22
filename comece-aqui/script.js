@@ -539,10 +539,17 @@
     button.addEventListener('click', () => setStep(currentStep - 1));
   });
 
-  form.querySelector('[data-finish-map]')?.addEventListener('click', showResult);
+  form.querySelector('[data-finish-map]')?.addEventListener('click', () => {
+    showResult();
+    window.daAnalytics?.sendEvent('roda_cycle_complete');
+  });
   form.querySelector('[data-review-map]')?.addEventListener('click', () => setStep(0));
-  form.querySelector('[data-save-image]')?.addEventListener('click', saveMapAsImage);
+  form.querySelector('[data-save-image]')?.addEventListener('click', () => {
+    window.daAnalytics?.sendEvent('roda_map_download');
+    saveMapAsImage();
+  });
   form.querySelector('[data-print-map]')?.addEventListener('click', () => {
+    window.daAnalytics?.sendEvent('roda_map_print');
     updateResult();
     const feedback = form.querySelector('[data-save-feedback]');
     if (feedback) feedback.textContent = 'Se o navegador não abrir a impressão, use “Salvar meu mapa como imagem”.';
