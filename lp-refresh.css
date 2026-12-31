@@ -1796,3 +1796,45 @@ button:focus-visible {
 @media (max-width: 700px) {
   .main-nav { right: 12px; width: calc(100% - 24px); }
 }
+
+/* RODA na prática */
+.main-nav {
+  max-height: calc(100dvh - 88px);
+  overflow-y: auto;
+}
+.ebook {
+  display: grid;
+  grid-template-columns: minmax(0, 290px) minmax(0, 560px);
+  justify-content: center;
+  column-gap: clamp(40px, 7vw, 100px);
+  padding-block: clamp(52px, 6vw, 88px);
+}
+.ebook .eyebrow {
+  grid-column: 2;
+  align-self: end;
+  font-family: var(--sans);
+  margin-bottom: 16px;
+}
+.ebook-cover {
+  grid-area: 1 / 1 / 3 / 2;
+  align-self: center;
+  width: 100%;
+  border-radius: 3px;
+  box-shadow: 0 16px 32px rgba(57,45,31,.18);
+}
+.ebook-copy h3 {
+  font-size: clamp(30px, 3.3vw, 44px);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+  margin-bottom: 20px;
+}
+.ebook-copy p { color: var(--muted); margin-bottom: 26px; }
+.ebook-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.ebook-actions strong { font: 600 23px var(--serif); }
+@media (max-width: 700px) {
+  .ebook { display: block; text-align: center; padding-block: 40px; }
+  .ebook-cover { width: min(48vw, 210px); margin: 22px auto 26px; }
+  .ebook-copy { max-width: 480px; margin-inline: auto; }
+  .ebook-copy p { font-size: 16px; text-wrap: pretty; margin-bottom: 20px; }
+  .ebook-actions { justify-content: center; gap: 12px 18px; }
+}

@@ -20,6 +20,14 @@
       return;
     }
 
+    if (link.hasAttribute('data-ebook-link')) {
+      sendEvent('roda_ebook_click', {
+        link_text: link.textContent.trim(),
+        link_url: link.href
+      });
+      return;
+    }
+
     var socialPlatforms = [
       ['instagram', link.hasAttribute('data-instagram')],
       ['youtube', link.hasAttribute('data-youtube')],
